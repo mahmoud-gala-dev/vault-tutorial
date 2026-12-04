@@ -2470,3 +2470,9 @@ body,
     transition: none !important;
   }
 }
+
+/* hide the overlay scrollbar thumb that painted over the hero on mobile */
+@media (max-width: 820px) {
+  * { scrollbar-width: none; }
+  *::-webkit-scrollbar { display: none; }
+}
